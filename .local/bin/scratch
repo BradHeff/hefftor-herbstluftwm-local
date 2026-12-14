@@ -1,0 +1,3 @@
+#!/usr/bin/sh
+# Shell for the scratchpad terminal (shown/hidden by ~/.config/herbstluftwm/scripts/scratchpad-toggle).
+exec "${SHELL:-/bin/bash}"
